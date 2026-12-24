@@ -13,6 +13,7 @@ class CapitalStructureGenerator:
         self.tranche_list = []
 
     def generate_tranches(self):
+        self.tranche_list = []
         current_top_pct = 1.0
         for key,val in self.tranche_multiples.items():
             required_ce = min(1.0, self.base_expected_loss * val)

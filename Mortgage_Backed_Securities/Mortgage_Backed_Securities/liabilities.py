@@ -48,13 +48,13 @@ class Tranche:
         return self.historical_interest_paid
 
     def get_historical_principal_paid(self):
-        return self.get_historical_principal_paid
+        return self.historical_principal_paid
 
     def get_historical_balance(self):
         return self.historical_balance
 
     def get_historical_losses_absorbed(self):
-        return self.get_historical_losses_absorbed
+        return self.historical_losses_absorbed
 
 
 
